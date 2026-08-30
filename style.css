@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #f4f6f8;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    width: 550px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+h1 {
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    color: #333;
+}
+
+
+.task-input {
+    display: flex;
+
+    gap: 10px;
+}
+
+
+#taskInput {
+    flex: 1;
+
+    padding: 12px;
+
+    font-size: 16px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    outline: none;
+}
+
+
+#taskInput:focus {
+    border-color: #555;
+}
+
+
+#addTaskBtn {
+    padding: 12px 18px;
+
+    background: #333;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+
+#addTaskBtn:hover {
+    background: #555;
+}
+
+
+/* Task Statistics */
+
+.task-stats {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 25px;
+
+    margin-bottom: 20px;
+
+    padding: 15px;
+
+    background: #f5f5f5;
+
+    border-radius: 8px;
+
+    text-align: center;
+}
+
+
+.task-stats div {
+    flex: 1;
+}
+
+
+.task-stats span {
+    display: block;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #333;
+}
+
+
+.task-stats p {
+    margin-top: 5px;
+
+    font-size: 13px;
+
+    color: #666;
+}
+
+
+/* Task List */
+
+#taskList {
+    list-style: none;
+}
+
+
+#taskList li {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    background: #f1f1f1;
+
+    padding: 12px;
+
+    margin-bottom: 10px;
+
+    border-radius: 6px;
+}
+
+
+#taskList li span {
+    flex: 1;
+
+    font-size: 16px;
+
+    color: #333;
+}
+
+
+/* Buttons */
+
+#taskList li button {
+    padding: 7px 10px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+
+#taskList li button:hover {
+    opacity: 0.8;
+}
+
+
+/* Completed Task */
+
+.completed {
+    text-decoration: line-through;
+
+    opacity: 0.5;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 90%;
+
+        padding: 20px;
+    }
+
+
+    .task-input {
+        flex-direction: column;
+    }
+
+
+    #addTaskBtn {
+        width: 100%;
+    }
+
+
+    #taskList li {
+        flex-wrap: wrap;
+    }
+
+}
